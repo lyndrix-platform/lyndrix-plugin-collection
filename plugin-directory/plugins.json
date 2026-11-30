@@ -36,10 +36,10 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "archived": false,
       "disabled": false,
-      "pushed_at": "2026-11-29T01:00:44Z",
+      "pushed_at": "2026-11-30T02:04:25Z",
       "updated_at": "2026-10-16T20:52:01Z"
     },
     {
@@ -203,6 +203,7 @@
       "default_branch": "main",
       "topics": [],
       "version_tags": [
+        "v1.8.1",
         "v1.8.0",
         "v1.7.1",
         "v1.7.0",
@@ -296,7 +297,7 @@
       "open_issues_count": 0,
       "archived": false,
       "disabled": false,
-      "pushed_at": "2026-11-25T01:57:36Z",
+      "pushed_at": "2026-11-29T21:46:47Z",
       "updated_at": "2026-11-11T13:11:46Z"
     },
     {
