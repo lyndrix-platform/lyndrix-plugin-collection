@@ -203,6 +203,7 @@
       "default_branch": "main",
       "topics": [],
       "version_tags": [
+        "v1.9.0",
         "v1.8.1",
         "v1.8.0",
         "v1.7.1",
@@ -297,7 +298,7 @@
       "open_issues_count": 0,
       "archived": false,
       "disabled": false,
-      "pushed_at": "2026-11-29T21:46:47Z",
+      "pushed_at": "2026-12-01T04:17:08Z",
       "updated_at": "2026-11-11T13:11:46Z"
     },
     {
@@ -377,6 +378,7 @@
       "default_branch": "main",
       "topics": [],
       "version_tags": [
+        "v1.9.0",
         "v1.8.0",
         "v1.7.0",
         "1.7.0",
@@ -415,7 +417,7 @@
       "open_issues_count": 1,
       "archived": false,
       "disabled": false,
-      "pushed_at": "2026-11-25T01:57:19Z",
+      "pushed_at": "2026-12-01T04:17:05Z",
       "updated_at": "2026-11-01T00:38:59Z"
     },
     {
@@ -428,6 +430,8 @@
       "default_branch": "main",
       "topics": [],
       "version_tags": [
+        "v2.0.1",
+        "v2.0.0",
         "v1.5.0",
         "v1.4.0",
         "1.4.0",
@@ -460,7 +464,7 @@
       "open_issues_count": 1,
       "archived": false,
       "disabled": false,
-      "pushed_at": "2026-11-25T01:57:40Z",
+      "pushed_at": "2026-12-01T05:00:09Z",
       "updated_at": "2026-11-01T00:39:07Z"
     }
   ]
