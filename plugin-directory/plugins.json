@@ -1,6 +1,6 @@
 {
   "slug_prefix": "lyndrix-",
-  "plugin_count": 10,
+  "plugin_count": 11,
   "plugins": [
     {
       "slug": "plugin-ai-assistant",
@@ -466,6 +466,26 @@
       "disabled": false,
       "pushed_at": "2026-12-01T05:00:09Z",
       "updated_at": "2026-11-01T00:39:07Z"
+    },
+    {
+      "slug": "plugin-wall-dashboard",
+      "name": "lyndrix-plugin-wall-dashboard",
+      "full_name": "lyndrix-platform/lyndrix-plugin-wall-dashboard",
+      "description": "Lyndrix plugin: Home Assistant dashboard for wall-mounted tablets — rooms, lights, shutters, timers and tasks on one screen",
+      "html_url": "https://github.com/lyndrix-platform/lyndrix-plugin-wall-dashboard",
+      "clone_url": "https://github.com/lyndrix-platform/lyndrix-plugin-wall-dashboard.git",
+      "default_branch": "main",
+      "topics": [],
+      "version_tags": [
+        "v0.1.0"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "archived": false,
+      "disabled": false,
+      "pushed_at": "2026-12-06T02:08:29Z",
+      "updated_at": "2026-12-06T02:06:08Z"
     }
   ]
 }
