@@ -1,7 +1,31 @@
 {
   "slug_prefix": "lyndrix-",
-  "plugin_count": 14,
+  "plugin_count": 15,
   "plugins": [
+    {
+      "slug": "card-energy",
+      "name": "lyndrix-card-energy",
+      "full_name": "lyndrix-platform/lyndrix-card-energy",
+      "description": "Lyndrix card package: energy flow card for Extended Dashboards",
+      "html_url": "https://github.com/lyndrix-platform/lyndrix-card-energy",
+      "clone_url": "https://github.com/lyndrix-platform/lyndrix-card-energy.git",
+      "default_branch": "main",
+      "topics": [
+        "dashboard",
+        "energy",
+        "lyndrix-kind-card"
+      ],
+      "version_tags": [
+        "v0.1.0"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "archived": false,
+      "disabled": false,
+      "pushed_at": "2026-12-07T16:50:29Z",
+      "updated_at": "2026-12-07T16:50:32Z"
+    },
     {
       "slug": "connector-checks",
       "name": "lyndrix-connector-checks",
