@@ -1,6 +1,6 @@
 {
   "slug_prefix": "lyndrix-",
-  "plugin_count": 11,
+  "plugin_count": 12,
   "plugins": [
     {
       "slug": "plugin-ai-assistant",
@@ -154,6 +154,30 @@
       "disabled": false,
       "pushed_at": "2026-11-25T01:57:49Z",
       "updated_at": "2026-11-01T00:38:52Z"
+    },
+    {
+      "slug": "plugin-extended-dashboards",
+      "name": "lyndrix-plugin-extended-dashboards",
+      "full_name": "lyndrix-platform/lyndrix-plugin-extended-dashboards",
+      "description": "Lyndrix plugin: dashboards from YAML with per-dashboard permissions, data from connector plugins and cards from card plugins",
+      "html_url": "https://github.com/lyndrix-platform/lyndrix-plugin-extended-dashboards",
+      "clone_url": "https://github.com/lyndrix-platform/lyndrix-plugin-extended-dashboards.git",
+      "default_branch": "main",
+      "topics": [
+        "dashboard",
+        "home-assistant",
+        "lyndrix-kind-app"
+      ],
+      "version_tags": [
+        "v0.2.0"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "archived": false,
+      "disabled": false,
+      "pushed_at": "2026-12-07T13:07:37Z",
+      "updated_at": "2026-12-07T13:07:56Z"
     },
     {
       "slug": "plugin-external-services",
