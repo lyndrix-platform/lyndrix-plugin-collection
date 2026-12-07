@@ -1,7 +1,31 @@
 {
   "slug_prefix": "lyndrix-",
-  "plugin_count": 13,
+  "plugin_count": 14,
   "plugins": [
+    {
+      "slug": "connector-checks",
+      "name": "lyndrix-connector-checks",
+      "full_name": "lyndrix-platform/lyndrix-connector-checks",
+      "description": "Lyndrix connector: online checks of servers and services as a data source for Extended Dashboards",
+      "html_url": "https://github.com/lyndrix-platform/lyndrix-connector-checks",
+      "clone_url": "https://github.com/lyndrix-platform/lyndrix-connector-checks.git",
+      "default_branch": "main",
+      "topics": [
+        "dashboard",
+        "lyndrix-kind-connector",
+        "monitoring"
+      ],
+      "version_tags": [
+        "v0.1.0"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "archived": false,
+      "disabled": false,
+      "pushed_at": "2026-12-07T14:49:11Z",
+      "updated_at": "2026-12-07T14:49:15Z"
+    },
     {
       "slug": "connector-ha",
       "name": "lyndrix-connector-ha",
