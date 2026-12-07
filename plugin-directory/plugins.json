@@ -1,7 +1,31 @@
 {
   "slug_prefix": "lyndrix-",
-  "plugin_count": 12,
+  "plugin_count": 13,
   "plugins": [
+    {
+      "slug": "connector-ha",
+      "name": "lyndrix-connector-ha",
+      "full_name": "lyndrix-platform/lyndrix-connector-ha",
+      "description": "Lyndrix connector: Home Assistant as a data source for Extended Dashboards",
+      "html_url": "https://github.com/lyndrix-platform/lyndrix-connector-ha",
+      "clone_url": "https://github.com/lyndrix-platform/lyndrix-connector-ha.git",
+      "default_branch": "main",
+      "topics": [
+        "dashboard",
+        "home-assistant",
+        "lyndrix-kind-connector"
+      ],
+      "version_tags": [
+        "v0.1.0"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "archived": false,
+      "disabled": false,
+      "pushed_at": "2026-12-07T13:18:31Z",
+      "updated_at": "2026-12-07T13:18:34Z"
+    },
     {
       "slug": "plugin-ai-assistant",
       "name": "lyndrix-plugin-ai-assistant",
