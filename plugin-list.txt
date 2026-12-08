@@ -13,3 +13,4 @@ https://github.com/lyndrix-platform/lyndrix-plugin-extended-dashboards
 https://github.com/lyndrix-platform/lyndrix-connector-ha
 https://github.com/lyndrix-platform/lyndrix-connector-checks
 https://github.com/lyndrix-platform/lyndrix-card-energy
+https://github.com/lyndrix-platform/lyndrix-connector-vikunja
