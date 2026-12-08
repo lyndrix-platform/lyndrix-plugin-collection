@@ -1,6 +1,6 @@
 {
   "slug_prefix": "lyndrix-",
-  "plugin_count": 15,
+  "plugin_count": 16,
   "plugins": [
     {
       "slug": "card-energy",
@@ -74,6 +74,30 @@
       "disabled": false,
       "pushed_at": "2026-12-07T15:39:01Z",
       "updated_at": "2026-12-07T13:18:34Z"
+    },
+    {
+      "slug": "connector-vikunja",
+      "name": "lyndrix-connector-vikunja",
+      "full_name": "lyndrix-platform/lyndrix-connector-vikunja",
+      "description": "Lyndrix connector: Vikunja projects and tasks (read-only) as a data source for Extended Dashboards",
+      "html_url": "https://github.com/lyndrix-platform/lyndrix-connector-vikunja",
+      "clone_url": "https://github.com/lyndrix-platform/lyndrix-connector-vikunja.git",
+      "default_branch": "main",
+      "topics": [
+        "dashboard",
+        "lyndrix-kind-connector",
+        "tasks"
+      ],
+      "version_tags": [
+        "v0.1.0"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "archived": false,
+      "disabled": false,
+      "pushed_at": "2026-12-08T00:19:45Z",
+      "updated_at": "2026-12-08T00:19:50Z"
     },
     {
       "slug": "plugin-ai-assistant",
