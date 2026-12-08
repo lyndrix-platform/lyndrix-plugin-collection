@@ -327,6 +327,7 @@
       "default_branch": "main",
       "topics": [],
       "version_tags": [
+        "v1.10.0",
         "v1.9.0",
         "v1.8.1",
         "v1.8.0",
@@ -422,7 +423,7 @@
       "open_issues_count": 0,
       "archived": false,
       "disabled": false,
-      "pushed_at": "2026-12-08T23:14:11Z",
+      "pushed_at": "2026-12-08T23:47:35Z",
       "updated_at": "2026-11-11T13:11:46Z"
     },
     {
