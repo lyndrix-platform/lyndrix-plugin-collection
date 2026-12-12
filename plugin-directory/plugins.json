@@ -272,6 +272,7 @@
         "lyndrix-kind-app"
       ],
       "version_tags": [
+        "v0.7.1",
         "v0.7.0",
         "v0.6.1",
         "v0.6.0",
@@ -283,10 +284,10 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "open_issues_count": 1,
+      "open_issues_count": 0,
       "archived": false,
       "disabled": false,
-      "pushed_at": "2026-12-11T11:54:36Z",
+      "pushed_at": "2026-12-11T22:18:35Z",
       "updated_at": "2026-12-07T13:07:56Z"
     },
     {
@@ -337,6 +338,7 @@
       "default_branch": "main",
       "topics": [],
       "version_tags": [
+        "v1.10.2",
         "v1.10.1",
         "1.10.1",
         "v1.10.0",
@@ -432,10 +434,10 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "open_issues_count": 2,
+      "open_issues_count": 1,
       "archived": false,
       "disabled": false,
-      "pushed_at": "2026-12-11T10:47:20Z",
+      "pushed_at": "2026-12-11T22:15:34Z",
       "updated_at": "2026-11-11T13:11:46Z"
     },
     {
